@@ -4,7 +4,7 @@ DBMS project by Shivansh Singla (2510992681, G11).
 
 ## Reports
 
-- [RISE_All_Phases_2510992681.pdf](RISE_All_Phases_2510992681.pdf): all four phases in one file
+- [2510992681_Rise.pdf](2510992681_Rise.pdf): all four phases in one file
 - Phase 1: [Shivansh_2510992681.pdf](Shivansh_2510992681.pdf) (problem, scope, entities, business rules)
 - Phase 2: [RISE_Phase2_2510992681.pdf](RISE_Phase2_2510992681.pdf) (ER model and tables)
 - Phase 3: [RISE_Phase3_2510992681.pdf](RISE_Phase3_2510992681.pdf) (normalization to BCNF, MySQL tables, joins)
