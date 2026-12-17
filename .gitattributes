@@ -1,2 +1,4 @@
 *.pdf binary
 *.sql text eol=lf
+*.png binary
+*.drawio text eol=lf

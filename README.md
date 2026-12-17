@@ -28,3 +28,12 @@ mysql -u root -p --force < sql/RISE_full_code.sql
 ```
 
 `--force` is needed because some test statements fail on purpose to show the constraints and error handling.
+
+## Other folders
+
+| Folder | What it has |
+|---|---|
+| [diagrams/](diagrams) | Phase 2 ER diagrams (draw.io source and PNG) |
+| [screenshots/](screenshots) | MySQL output screenshots used in Phase 3 and 4 |
+| [tools/](tools) | Scripts that draw the diagrams, capture screenshots, join the SQL files and build the reports |
+| [sql/run_full.bat](sql/run_full.bat) | Runs the full SQL file on a local MySQL server on Windows |

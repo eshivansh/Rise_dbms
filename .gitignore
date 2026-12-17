@@ -1,0 +1,9 @@
+ref/
+CHO.pdf
+*.docx
+sql/shots/
+sql/full_output.txt
+*_text.md
+phase2.txt
+RISE_Viva_Guide_*
+__pycache__/
